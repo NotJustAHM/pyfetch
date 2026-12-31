@@ -145,9 +145,10 @@ def download_video(
                 "player_js_variant": ["tv"],
             },
         },
+        "sleep_requests": 1,
         "sleep_interval": 5,
         "max_sleep_interval": 10,
-        "sleep_requests": 1,
+        "download_archive": str(output_path / "archive.txt"),
     }
 
     if cookies_from_browser:
